@@ -138,7 +138,7 @@ jobs:
       # publish-release.yml signs the AppImage afterwards: it is the update payload of Linux (the .deb and .rpm only
       # announce a new version).
       - name: Build packages
-        uses: tauri-apps/tauri-action@1deb371b0cd8bd54025b384f1cd735e725c4060f # action-v1.0.0
+        uses: tauri-apps/tauri-action@2bdb93444bec41549fade7826d20ae1631b599eb # action-v1.0.1
         env:
           REPEAT_THAT_UPDATER_PUBKEY: ${{ vars.TAURI_UPDATER_PUBKEY }}
         with:
